@@ -63,7 +63,11 @@ Notes:
 - Nix only sees files tracked by git. `git add` new files before rebuilding.
 - `--impure` is needed on macOS to read the optional company CA chain from
   `~/.local/share/certs/company-ca.pem` (outside the repo; skipped if missing).
-- Machine-local shell settings can go in `~/.zsh/local.zsh` (plain file, not in the repo).
+- Machine-local settings live outside the repo, in plain files that are skipped if missing:
+  - `~/.config/home-manager/local.nix`: home-manager module (extra packages)
+  - `~/.gitconfig_local`: git config
+  - `~/.zsh/local.zsh`: shell settings
+  - `~/.ssh/config.local`: ssh hosts
 
 ### Updating
 ```bash
