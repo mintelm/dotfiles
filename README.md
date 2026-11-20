@@ -13,7 +13,7 @@ Each machine is a combination of layers:
 | Layer | Contents | Used by |
 |---|---|---|
 | `home/terminal.nix` | dotfiles, CLI tools, language servers, gpg, ssh | every machine |
-| `home/desktop.nix` | GUI app configs (Ghostty) | desktops |
+| `home/desktop.nix` | GUI app configs | desktops |
 | `home/darwin.nix` | macOS specifics | Macs |
 | `home/linux.nix` | Linux specifics | Linux machines |
 
@@ -33,7 +33,7 @@ Machines in `nix/flake.nix`:
 
 ### Installation
 1. Install [Lix](https://lix.systems/install/) (or Nix). On macOS, also install
-   [Homebrew](https://brew.sh): nix-darwin uses it for the GUI apps (Firefox, Ghostty, AeroSpace).
+   [Homebrew](https://brew.sh): nix-darwin uses it for the GUI apps.
 2. Clone this repo to `~/mintelm/dotfiles`. The symlinks expect this path.
 3. On Linux, add the machine to `homeConfigurations` in `nix/flake.nix`
    (examples are in the file):
@@ -43,8 +43,8 @@ Machines in `nix/flake.nix`:
      home = [ ./home/terminal.nix ./home/linux.nix ];  # + ./home/desktop.nix on a desktop
    };
    ```
-   On Arch, also install zsh and the GUI apps (`ghostty`, `firefox`) with
-   pacman: nix GUI apps can't use the system's graphics drivers outside NixOS.
+   On Arch, also install zsh and the GUI apps with pacman: nix GUI apps can't
+   use the system's graphics drivers outside NixOS.
 4. Run:
    ```bash
    ./install.sh [-c NAME] [-b]   # see ./install.sh -h
