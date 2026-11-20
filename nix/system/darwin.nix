@@ -12,7 +12,8 @@ in {
   # activation. Homebrew itself is not installed by nix.
   homebrew = {
     enable = true;
-    casks = [ "firefox" "ghostty" ];
+    taps = [ "nikitabobko/tap" ];
+    casks = [ "firefox" "ghostty" "nikitabobko/tap/aerospace" ];
     # this list is authoritative: anything else installed with brew is removed
     onActivation.cleanup = "uninstall";
   };

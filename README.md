@@ -33,7 +33,7 @@ Machines in `nix/flake.nix`:
 
 ### Installation
 1. Install [Lix](https://lix.systems/install/) (or Nix). On macOS, also install
-   [Homebrew](https://brew.sh): nix-darwin uses it for the GUI apps (Firefox, Ghostty).
+   [Homebrew](https://brew.sh): nix-darwin uses it for the GUI apps (Firefox, Ghostty, AeroSpace).
 2. Clone this repo to `~/mintelm/dotfiles`. The symlinks expect this path.
 3. On Linux, add the machine to `homeConfigurations` in `nix/flake.nix`
    (examples are in the file):

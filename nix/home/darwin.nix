@@ -13,5 +13,7 @@
   # a template: colima rewrites instance configs, but not this
   home.file.".colima/_templates/default.yaml".source = link "config/colima/colima.yaml";
 
+  xdg.configFile."aerospace/aerospace.toml".source = link "config/aerospace/aerospace.toml";
+
   services.gpg-agent.pinentry.package = pkgs.pinentry_mac;
 }
