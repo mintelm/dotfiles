@@ -13,7 +13,7 @@ in {
   homebrew = {
     enable = true;
     taps = [ "nikitabobko/tap" ];
-    casks = [ "firefox" "ghostty" "nikitabobko/tap/aerospace" ];
+    casks = [ "firefox" "ghostty" "linearmouse" "nikitabobko/tap/aerospace" ];
     # this list is authoritative: anything else installed with brew is removed
     onActivation.cleanup = "uninstall";
   };
