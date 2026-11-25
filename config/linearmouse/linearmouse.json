@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schema.linearmouse.app/0.13.0",
+  "schemes": [
+    {
+      "if": { "device": { "category": "mouse" } },
+      "buttons": {
+        "mappings": [
+          { "scroll": "up", "option": true, "action": "missionControl" },
+          { "scroll": "down", "option": true, "action": "appExpose" }
+        ]
+      }
+    },
+    {
+      "if": { "device": { "category": "trackpad" } },
+      "scrolling": { "reverse": { "vertical": true } }
+    }
+  ]
+}
