@@ -6,6 +6,7 @@ theme = Catppuccin Mocha
 font-size = 14
 font-family = Maple Mono NL NF
 font-thicken = true
+window-title-font-family = Maple Mono NL NF
 window-padding-x = 4
 window-padding-y = 4
 window-padding-balance = true
