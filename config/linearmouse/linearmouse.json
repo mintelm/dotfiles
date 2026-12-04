@@ -1,18 +1,58 @@
 {
-  "$schema": "https://schema.linearmouse.app/0.13.0",
-  "schemes": [
+  "$schema" : "https:\/\/schema.linearmouse.app\/0.13.0",
+  "schemes" : [
     {
-      "if": { "device": { "category": "mouse" } },
-      "buttons": {
-        "mappings": [
-          { "scroll": "up", "option": true, "action": "missionControl" },
-          { "scroll": "down", "option": true, "action": "appExpose" }
+      "buttons" : {
+        "mappings" : [
+          {
+            "action" : "missionControl",
+            "trigger" : {
+              "input" : {
+                "wheel" : "up"
+              },
+              "modifiers" : [
+                "option"
+              ]
+            }
+          },
+          {
+            "action" : "appExpose",
+            "trigger" : {
+              "input" : {
+                "wheel" : "down"
+              },
+              "modifiers" : [
+                "option"
+              ]
+            }
+          }
         ]
+      },
+      "if" : {
+        "device" : {
+          "category" : "mouse"
+        }
+      },
+      "scrolling" : {
+        "reverse" : {
+          "vertical" : true
+        }
       }
     },
     {
-      "if": { "device": { "category": "trackpad" } },
-      "scrolling": { "reverse": { "vertical": true } }
+      "if" : {
+        "device" : {
+          "category" : "trackpad"
+        }
+      },
+      "scrolling" : {
+        "acceleration" : 1,
+        "distance" : "auto",
+        "smoothed" : {
+          "enabled" : false
+        },
+        "speed" : 0
+      }
     }
   ]
 }

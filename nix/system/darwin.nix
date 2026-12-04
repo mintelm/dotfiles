@@ -40,6 +40,18 @@ in {
     reattach = true;
   };
 
+  # Natural scrolling: also sets the direction of the trackpad swipe between
+  # Spaces. LinearMouse reverses the mouse wheel back.
+  system.defaults.NSGlobalDomain."com.apple.swipescrolldirection" = true;
+  system.defaults.".GlobalPreferences"."com.apple.mouse.scaling" = 1.5;
+  # Pointer acceleration off
+  system.defaults.CustomUserPreferences.NSGlobalDomain."com.apple.mouse.linear" = true;
+  # Light click
+  system.defaults.trackpad.FirstClickThreshold = 0;
+  system.defaults.trackpad.SecondClickThreshold = 0;
+  # Keep Spaces in a fixed order
+  system.defaults.dock.mru-spaces = false;
+
   system.primaryUser = user;
   users.users.${user}.home = "/Users/${user}";
 
