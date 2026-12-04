@@ -12,7 +12,7 @@ in {
   # activation. Homebrew itself is not installed by nix.
   homebrew = {
     enable = true;
-    casks = [ "firefox" "ghostty" "linearmouse" ];
+    casks = [ "crisp" "firefox" "ghostty" "linearmouse" ];
     # this list is authoritative: anything else installed with brew is removed
     onActivation.cleanup = "uninstall";
   };
